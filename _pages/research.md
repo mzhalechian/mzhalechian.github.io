@@ -101,7 +101,7 @@ A. Dean, M. Zhalechian, I. Attari, MP. Van Oyen, M. Garifullin&dagger;, J. Pardo
   * <span style="color:black">Selected for presentation at the Healthcare SIG Track, MSOM Conference, 2026 </span>  
   * <span style="color:black">Accepted at Michigan Medicine Quality Month Symposium, 2024 </span>  
 
-* Interpretable Design of Coordinated Multi-Agent Mobile Health Applications     
+* Who Should Speak, and When? Beyond Single-Behavior mHealth     
 In Preparation      
 M. Zhalechian, H. Hejazian, S. Saghafian, Y. Fukuoka
 
