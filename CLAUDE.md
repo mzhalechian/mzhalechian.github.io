@@ -276,9 +276,10 @@ Use Crossref for citation metadata rather than the CV:
 
 ## 7. Change log
 
-- **Dec 2026** — mHealth paper renamed to "Who Should Speak, and When? Beyond
-  Single-Behavior mHealth" on the research page and both CVs (In Progress entry
-  and talks heading). Synced the master's Nov 2026 INFORMS Annual Meeting talk and
+- **Dec 2026** — mHealth paper renamed, finally to "Who Should Speak, and When?
+  Multi-Agent Coordination Beyond Single-Behavior mHealth", on the research page
+  and both CVs (In Progress entry and talks heading). The talks heading carries a
+  `\\` after "When?": on one line it overflows the margin by 7pt. Synced the master's Nov 2026 INFORMS Annual Meeting talk and
   the Angshuman Pal PhD committee line into the website CV (the master's stray line
   break before ", Kelley School of Business" fixed in both).
 - **Nov 2026** — Won the 2026 INFORMS JFIG Teaching Excellence Award and the
