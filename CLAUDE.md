@@ -279,9 +279,15 @@ Use Crossref for citation metadata rather than the CV:
 - **Dec 2026** — mHealth paper renamed, finally to "Who Should Speak, and When?
   Multi-Agent Coordination Beyond Single-Behavior mHealth", on the research page
   and both CVs (In Progress entry and talks heading). The talks heading carries a
-  `\\` after "When?": on one line it overflows the margin by 7pt. Synced the master's Nov 2026 INFORMS Annual Meeting talk and
-  the Angshuman Pal PhD committee line into the website CV (the master's stray line
-  break before ", Kelley School of Business" fixed in both).
+  `\\` after "When?": on one line it overflows the margin by 7pt. Then the paper
+  went Under Review: research page status "In Preparation" → "Under Review"; in
+  both CVs it moved from In Progress to Working Papers as [11] (before the MSOM
+  opioid paper, now [12], matching the site order), with the same `\\` after
+  "When?" so "mHealth" isn't left alone on a line; In Progress renumbered
+  [13]–[16]. The master says plain "Under Review" (no journal given). Synced the
+  master's Nov 2026 INFORMS Annual Meeting talk and the Angshuman Pal PhD
+  committee line into the website CV (the master's stray line break before
+  ", Kelley School of Business" fixed in both).
 - **Nov 2026** — Won the 2026 INFORMS JFIG Teaching Excellence Award and the
   INFORMS Data Mining Society Teaching Award: Finalist → Winner on the awards,
   research, and teaching pages, home Recent Recognition and teaching paragraph,

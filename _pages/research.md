@@ -102,7 +102,7 @@ A. Dean, M. Zhalechian, I. Attari, MP. Van Oyen, M. Garifullin&dagger;, J. Pardo
   * <span style="color:black">Accepted at Michigan Medicine Quality Month Symposium, 2024 </span>  
 
 * Who Should Speak, and When? Multi-Agent Coordination Beyond Single-Behavior mHealth     
-In Preparation      
+Under Review      
 M. Zhalechian, H. Hejazian, S. Saghafian, Y. Fukuoka
 
 * Operations Management for Restorative Public Health: Grand Challenges in Reversing the Damage of the Opioid Crisis    
