@@ -285,7 +285,8 @@ Use Crossref for citation metadata rather than the CV:
   wants the title continuous, **no line break after "When?"** (a `\\` there was
   tried and removed). So "mHealth" wraps to a second line in both places; the
   talks heading is wrapped in `{\emergencystretch=2em ...\par}` because on one
-  line it overflows the margin by 7pt. The master says plain "Under Review" (no journal given). Synced the
+  line it overflows the margin by 7pt. The master says plain "Under Review" (no journal given).
+  SSRN link (abstract_id=7851982) on the research page title and the CVs' [11] entry. Synced the
   master's Nov 2026 INFORMS Annual Meeting talk and the Angshuman Pal PhD
   committee line into the website CV (the master's stray line break before
   ", Kelley School of Business" fixed in both).
