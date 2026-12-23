@@ -276,6 +276,11 @@ Use Crossref for citation metadata rather than the CV:
 
 ## 7. Change log
 
+- **Dec 2026** — One collaborator marker instead of two: `† denotes clinical and
+  industry collaborators` (CV legend; both legends on the research page). The
+  former `(M.D.)` names now carry † (Fu, Khawaja, Stein, Vaughn, Lee), and Y.
+  Fukuoka (nursing scientist, mHealth paper) gets † too. "In Progress" `with ...`
+  lines carry no markers, on the site or the CV.
 - **Dec 2026** — mHealth paper renamed, finally to "Who Should Speak, and When?
   Multi-Agent Coordination Beyond Single-Behavior mHealth", on the research page
   and both CVs (In Progress entry and talks heading). Then the paper went Under

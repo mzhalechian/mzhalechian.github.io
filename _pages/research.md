@@ -30,7 +30,7 @@ author_profile: true
 </style>
 
 ### Published & Accepted Papers
-[&dagger; denotes industry collaborators] [(M.D.) denotes M.D. collaborators]
+[&dagger; denotes clinical and industry collaborators]
 
 ___
 * [Harmonizing Safety and Speed: A Human-Algorithm Approach to Enhance the FDA's Medical Device Clearance Policy](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.06477)   
@@ -72,16 +72,16 @@ M. Zhalechian, E. Keyvanshokooh, C. Shi, MP. Van Oyen
 * [Validation of a Visual Field Prediction Tool for Glaucoma: A Multicenter Study Involving Patients with Glaucoma from Throughout the United Kingdom](https://www.sciencedirect.com/science/article/abs/pii/S0002939425000212)         
 Accepted at **American Journal of Ophthalmology**   
 Collaboration with Medisoft UK    
-A. Dean, DJ. Fu (M.D.), M. Zhalechian, MP. Van Oyen, M. Lavieri, AP. Khawaja (M.D.), J. Stein (M.D.) 
+A. Dean, DJ. Fu&dagger;, M. Zhalechian, MP. Van Oyen, M. Lavieri, AP. Khawaja&dagger;, J. Stein&dagger; 
 
 * [Augmenting Kalman Filter Machine Learning Models with Data from Optical Coherence Tomography to Predict Future Visual Field Loss: The African Descent and Glaucoma Evaluation Study](https://www.sciencedirect.com/science/article/pii/S2666914521000890)  
 Accepted at **Ophthalmology Science**  
 Collaboration with Kellogg Eye Center and Shiley Eye Institute    
-M. Zhalechian, MP. Van Oyen, M. Lavieri, C. Andrew&dagger;, J. Stein (M.D.), et al.    
+M. Zhalechian, MP. Van Oyen, M. Lavieri, C. Andrew&dagger;, J. Stein&dagger;, et al.    
 
 
 ### Working Papers
-[&dagger; denotes industry collaborators] [(M.D.) denotes M.D. collaborators]
+[&dagger; denotes clinical and industry collaborators]
 
 ___  
 * [Learning Bundle Pricing of Reusable Resources](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4952453)      
@@ -91,7 +91,7 @@ A. Dean, M. Zhalechian, C. Shi
 
 * [Does Early Pain Management Pay Off? Evidence on Utilization, Costs, and Surgeries](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6731198)     
 Under Review     
-B. Li, M. Zhalechian, C. Chen, N. Vaughn (M.D.), H. Lee (M.D.) 
+B. Li, M. Zhalechian, C. Chen, N. Vaughn&dagger;, H. Lee&dagger; 
 
 * [From Implementation to Impact: Human-Algorithm Collaboration in Hospital Bed Placement](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5510659)   
 Under Review   
@@ -103,7 +103,7 @@ A. Dean, M. Zhalechian, I. Attari, MP. Van Oyen, M. Garifullin&dagger;, J. Pardo
 
 * [Who Should Speak, and When? Multi-Agent Coordination Beyond Single-Behavior mHealth](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7851982)     
 Under Review      
-M. Zhalechian, H. Hejazian, S. Saghafian, Y. Fukuoka
+M. Zhalechian, H. Hejazian, S. Saghafian, Y. Fukuoka&dagger;
 
 * Operations Management for Restorative Public Health: Grand Challenges in Reversing the Damage of the Opioid Crisis    
 Major Revision at **Manufacturing & Service Operations Management**    
